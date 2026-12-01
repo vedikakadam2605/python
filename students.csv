@@ -1,0 +1,13 @@
+Student_ID,Name,Department,Semester,Subject,Marks,Attendance
+101,Aarav,AI & DS,1,Python,88,92
+102,Diya,AI & DS,1,Python,76,85
+103,Ishaan,Computer,1,Python,91,96
+104,Meera,AI & DS,1,Python,64,78
+105,Kabir,Computer,1,Python,72,81
+106,Anaya,AI & DS,2,Mathematics,84,90
+107,Vivaan,Computer,2,Mathematics,69,74
+108,Sara,AI & DS,2,Mathematics,95,98
+109,Reyansh,Computer,2,Mathematics,58,68
+110,Myra,AI & DS,2,Mathematics,81,88
+111,Arjun,AI & DS,1,Physics,73,83
+112,Kiara,Computer,1,Physics,87,94
